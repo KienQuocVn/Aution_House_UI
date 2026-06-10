@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663577687406",
+    "project_id": "auction-house-9c3db",
+    "storage_bucket": "auction-house-9c3db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663577687406:android:cc09e13edb7118b6b4fd7f",
+        "android_client_info": {
+          "package_name": "com.quyenmai.auctionapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ2YX2FzkAkScSyNRUyRqQ5PpXCYBsfHM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
